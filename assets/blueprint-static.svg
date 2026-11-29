@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 860" width="700" height="860" role="img" aria-labelledby="title desc">
   <title id="title">Christian Blank · Senior Software Engineer</title>
-  <desc id="desc">Senior Software Engineer from Germany, currently working in the field of Biotechnology: Laboratory Analytical Instruments. 9,267 total contributions, 3,676 in the last 365 days, current streak 189 days.</desc>
+  <desc id="desc">Senior Software Engineer from Germany, currently working in the field of Biotechnology: Laboratory Analytical Instruments. 9,274 total contributions, 3,683 in the last 365 days, current streak 189 days.</desc>
   <style>
     text { fill: #e9f3ff; }
     .mono { font-family: ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace; }
@@ -129,11 +129,11 @@
     <rect class="year-bar" style="animation-delay: 0.775s" x="255.4" y="113.7" width="24.9" height="4.3" fill="url(#h2)" stroke="#e9f3ff"/>
     <text class="mono" x="267.9" y="109.7" font-size="8" text-anchor="middle">190</text>
     <text class="mono" x="267.9" y="130" font-size="8" text-anchor="middle" opacity=".8">2018</text>
-    <rect class="year-bar" style="animation-delay: 0.810s" x="296.9" y="112.1" width="24.9" height="5.9" fill="url(#h2)" stroke="#e9f3ff"/>
-    <text class="mono" x="309.3" y="108.1" font-size="8" text-anchor="middle">260</text>
+    <rect class="year-bar" style="animation-delay: 0.810s" x="296.9" y="112.2" width="24.9" height="5.8" fill="url(#h2)" stroke="#e9f3ff"/>
+    <text class="mono" x="309.3" y="108.2" font-size="8" text-anchor="middle">260</text>
     <text class="mono" x="309.3" y="130" font-size="8" text-anchor="middle" opacity=".8">2019</text>
-    <rect class="year-bar" style="animation-delay: 0.845s" x="338.3" y="110.3" width="24.9" height="7.7" fill="url(#h2)" stroke="#e9f3ff"/>
-    <text class="mono" x="350.7" y="106.3" font-size="8" text-anchor="middle">340</text>
+    <rect class="year-bar" style="animation-delay: 0.845s" x="338.3" y="110.4" width="24.9" height="7.6" fill="url(#h2)" stroke="#e9f3ff"/>
+    <text class="mono" x="350.7" y="106.4" font-size="8" text-anchor="middle">340</text>
     <text class="mono" x="350.7" y="130" font-size="8" text-anchor="middle" opacity=".8">2020</text>
     <rect class="year-bar" style="animation-delay: 0.880s" x="379.7" y="108.3" width="24.9" height="9.7" fill="url(#h2)" stroke="#e9f3ff"/>
     <text class="mono" x="392.1" y="104.3" font-size="8" text-anchor="middle">430</text>
@@ -144,14 +144,14 @@
     <rect class="year-bar" style="animation-delay: 0.950s" x="462.6" y="101.8" width="24.9" height="16.2" fill="url(#h2)" stroke="#e9f3ff"/>
     <text class="mono" x="475.0" y="97.8" font-size="8" text-anchor="middle">720</text>
     <text class="mono" x="475.0" y="130" font-size="8" text-anchor="middle" opacity=".8">2023</text>
-    <rect class="year-bar" style="animation-delay: 0.985s" x="504.0" y="93.2" width="24.9" height="24.8" fill="url(#h2)" stroke="#e9f3ff"/>
-    <text class="mono" x="516.4" y="89.2" font-size="8" text-anchor="middle">1,100</text>
+    <rect class="year-bar" style="animation-delay: 0.985s" x="504.0" y="93.3" width="24.9" height="24.7" fill="url(#h2)" stroke="#e9f3ff"/>
+    <text class="mono" x="516.4" y="89.3" font-size="8" text-anchor="middle">1,100</text>
     <text class="mono" x="516.4" y="130" font-size="8" text-anchor="middle" opacity=".8">2024</text>
-    <rect class="year-bar" style="animation-delay: 1.020s" x="545.4" y="82.0" width="24.9" height="36.0" fill="url(#h2)" stroke="#e9f3ff"/>
-    <text class="mono" x="557.9" y="78.0" font-size="8" text-anchor="middle">1,600</text>
+    <rect class="year-bar" style="animation-delay: 1.020s" x="545.4" y="82.1" width="24.9" height="35.9" fill="url(#h2)" stroke="#e9f3ff"/>
+    <text class="mono" x="557.9" y="78.1" font-size="8" text-anchor="middle">1,600</text>
     <text class="mono" x="557.9" y="130" font-size="8" text-anchor="middle" opacity=".8">2025</text>
     <rect class="year-bar" style="animation-delay: 1.055s" x="586.9" y="38.0" width="24.9" height="80.0" fill="url(#h2)" stroke="#e9f3ff" stroke-dasharray="3 2"/>
-    <text class="mono" x="599.3" y="34.0" font-size="8" text-anchor="middle">3,555</text>
+    <text class="mono" x="599.3" y="34.0" font-size="8" text-anchor="middle">3,562</text>
     <text class="mono" x="599.3" y="130" font-size="8" text-anchor="middle" opacity=".8">2026</text>
   <line x1="40" y1="118" x2="620" y2="118" stroke="#e9f3ff" stroke-width="1"/>
   <line x1="40" y1="140" x2="620" y2="140" stroke="#e9f3ff" stroke-width=".6" marker-start="url(#al)" marker-end="url(#ar)"/>
@@ -169,13 +169,13 @@
     <text class="mono" x="448" y="31" font-size="10" font-weight="400">Germany</text>
     <rect x="0" y="40" width="220" height="40" fill="none" stroke="#e9f3ff" stroke-opacity=".65" stroke-width=".5"/>
     <text class="mono" x="8" y="53" font-size="7.5" opacity=".65" letter-spacing="1">TOTAL CONTRIBUTIONS</text>
-    <text class="mono" x="8" y="71" font-size="14" font-weight="700">9,267</text>
+    <text class="mono" x="8" y="71" font-size="14" font-weight="700">9,274</text>
     <rect x="220" y="40" width="220" height="40" fill="none" stroke="#e9f3ff" stroke-opacity=".65" stroke-width=".5"/>
     <text class="mono" x="228" y="53" font-size="7.5" opacity=".65" letter-spacing="1">CURRENT STREAK</text>
     <text class="mono" x="228" y="71" font-size="14" font-weight="700">189 days</text>
     <rect x="440" y="40" width="220" height="40" fill="none" stroke="#e9f3ff" stroke-opacity=".65" stroke-width=".5"/>
     <text class="mono" x="448" y="53" font-size="7.5" opacity=".65" letter-spacing="1">LAST 365 DAYS</text>
-    <text class="mono" x="448" y="71" font-size="14" font-weight="700">3,676</text>
+    <text class="mono" x="448" y="71" font-size="14" font-weight="700">3,683</text>
     <rect x="0" y="80" width="220" height="40" fill="none" stroke="#e9f3ff" stroke-opacity=".65" stroke-width=".5"/>
     <text class="mono" x="8" y="93" font-size="7.5" opacity=".65" letter-spacing="1">ON GITHUB SINCE</text>
     <text class="mono" x="8" y="111" font-size="14" font-weight="700">Dec 2013</text>
